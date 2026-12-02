@@ -1,4 +1,3 @@
-
 content = Base.read("2026/data/day01_data.txt", String)
 lines = split(content, "\n")
 # Convert to ints
@@ -9,7 +8,7 @@ counts = Dict()
 top_three = Int[]
 bottom_three = Int[]
 
-for id in ids 
+for id in ids
     if id ∉ keys(counts)
         counts[id] = 0
     end
